@@ -411,3 +411,159 @@ a{
 
 }
 
+.service-inner h2{
+
+    font-size: 38px;
+    line-height: 1.3;
+    color: var(--navy);
+
+}
+
+.service-inner > p{
+
+    font-size: 15px;
+    line-height: 2;
+    color: #60616a;
+
+}
+
+/*contact parttttt*/
+
+.contact{
+
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.light-heading h2{
+
+    color: white;
+
+}
+
+.contact-intro{
+
+    color: #ded9d0;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: -25px auto 40px;
+    max-width: 500px;
+
+}
+
+.contact-details{
+
+    max-width: 650px;
+    margin: auto;
+    display: grid;
+    gap: 20px;
+    text-align: left;
+
+}
+
+.contact-item{
+
+    display:flex;
+    align-items: center;
+    gap: 22px;
+    padding: 15px 20px;
+    border-bottom: 1px solid #ffffff25;
+
+}
+
+.contact-icon{
+
+    display: grid;
+    place-items:center ;
+    min-width: 42px;
+    height: 42px;
+    background: var(--gold);
+    color: var(--navy);
+    border-radius: 50%;
+    font-size: 20px;
+
+}
+
+.contact-item small{
+
+    color: var(--gold-light);
+    font-size: 10px;
+    letter-spacing: 2px;
+
+}
+
+.contact-item p{
+
+    margin-top: 5px;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+
+}
+
+.contact-button{
+
+    background:var(--cream) ;
+    color: var(--navy);
+    margin-top:35px;
+    font-weight: 700;
+
+}
+
+/*footerrrrrrrrr parttt*/
+
+footer{
+
+    background: #0d182a;
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+
+}
+
+.footer-brand{
+
+    color: var(--gold-light);
+    font-family: serif;
+    font-size: 24px;
+    letter-spacing: 2px;
+
+}
+
+footer p{
+
+    font-size: 12px;
+    margin: 12px 0;
+    color: #d6d3ce;
+
+}
+
+.footer-line{
+
+    height: 1px;
+    max-width: 250px;
+    background: var(--gold);
+    margin: 20px auto;
+
+}
+
+footer small{
+
+    color: #aaa8a5;
+    font-size: 11px;
+
+}
+
+/*back to top partt*/
+
+#backToTop{
+
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 48px;
+    height: 48px;
+}
