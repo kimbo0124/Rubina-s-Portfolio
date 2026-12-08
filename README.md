@@ -19,4 +19,4 @@ This website provides information about her Professional background, areas of pr
 - JavaScript
 
 ## AI USAGE !!
-I took some help from AI while working on this project, mostly for fixing bugs/errors and to correct the grammer in the texts. The coding and changes were done by me.
+I took some help from AI while working on this project, mostly for fixing bugs/errors and to correct the grammer in the texts(also for giving the sentences a grammetical structure). The coding and changes were done by me.
