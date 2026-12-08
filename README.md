@@ -5,10 +5,9 @@ A professional portfolio website for my elder sister, showcasing her journey, ex
 This website provides information about her Professional background, areas of practice, achievements and social work. It is designed to create a simple and accessible online presence.
 
 ## LINK TO THE WEBSITE
-[Visit Rubina's Portfolio](https://rubina-portfolio-sage.vercel.app/)
+[Roobina's Portfolio](https://rubina-portfolio-sage.vercel.app/)
 
 ## Features
-- Professional introduction
 - Areas of practice
 - About section
 - Experience and achievements
@@ -18,3 +17,6 @@ This website provides information about her Professional background, areas of pr
 - HTML
 - CSS
 - JavaScript
+
+## AI Usage
+I took some help from AI while working on this project, mostly for fixing bugs/errors and to correct the grammer in the texts. The coding and changes were done by me.
