@@ -36,7 +36,7 @@ body{
 
 h1,h2,h3{
 
-    font-family: 'playfair display',serif;
+    font-family: 'Playfair Display',serif;
 
 }
 
@@ -68,8 +68,8 @@ a{
     grid-template-columns: 1fr 1.05fr;
     align-items: center;
     min-height: 600px;
-    padding: 55px 9% 75px;
-    gap: 48px;
+    padding: 45px 9% 65px;
+    gap: 55px;
 
 }
 
@@ -92,7 +92,6 @@ a{
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: centert top;
 
 }
 
@@ -323,72 +322,52 @@ a{
 
 }
 
-.practice-grid{
+.practice-list{
 
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-    gap: 22px;
-    max-width: 1050px;
+    max-width: 850px;
     margin: auto;
 
 }
 
-.practice-card{
+.practice-item{
 
-    position: relative;
     display: flex;
     align-items: center;
-    gap: 25px;
-    padding: 30px;
-    background: #fffaf3;
-    border: 1px solid #e2c9a9;
-    border-radius: 15px;
+    gap: 28px;
+    padding:25px 15px;
+    border-bottom: 1px solid #9c7746;
     transition: 0.3s ease;
-    overflow: hidden;
 
 }
 
-.practice-card:hover{
+.practice-item:hover{
 
-    transform: translateY(-5px);
-    border-color: var(--gold);
-    box-shadow: 0 12px 30px #14213912 ;
+    padding-left: 25px;
 
 }
 
-.card-icon{
+.practice-number{
 
-    font-size: 42px;
+    font-family:'Playfair Display', serif;
+    font-size: 28px;
     color: var(--gold);
-    min-width: 55px;
-    text-align: center;
+    min-width: 45px;
 
 }
 
-.practice-card h3{
+.practice-item h3{
 
-    font-size: 20px;
-    margin-bottom: 9px;
-    color: var(--navy);
+    font-size: 21px;
+    color: var(--gold);
+    margin-bottom: 7px;
 
 }
 
-.practice-card p{
+.practice-item p{
 
     font-size: 13px;
-    line-height: 1.6;
-    color: #747078;
-
-}
-
-.card-number{
-
-    position: absolute;
-    top: 12px;
-    right: 17px;
-    color: #d6b98f;
-    font-family:serif ;
-    font-size: 13px;
+    line-height: 1.7;
+    color: #1e1626;
 
 }
 
@@ -436,6 +415,7 @@ a{
     text-align: center;
     position: relative;
     overflow: hidden;
+    padding: 85px 9%;
 
 }
 
@@ -450,17 +430,18 @@ a{
     color: #ded9d0;
     font-size: 15px;
     line-height: 1.8;
-    margin: -25px auto 40px;
+    text-align: center;
+    margin: 0 auto 40px;
     max-width: 500px;
 
 }
 
 .contact-details{
 
-    max-width: 650px;
+    max-width: 600px;
     margin: auto;
     display: grid;
-    gap: 20px;
+    gap: 12px;
     text-align: left;
 
 }
@@ -469,9 +450,12 @@ a{
 
     display:flex;
     align-items: center;
+    border: 1px solid #ffffff20;
     gap: 22px;
-    padding: 15px 20px;
-    border-bottom: 1px solid #ffffff25;
+    padding: 18px 22px;
+    border-bottom: 1px solid var(--gold);
+    border-radius: 12px;
+    transition: 0.3s ease;
 
 }
 
@@ -496,11 +480,18 @@ a{
 
 }
 
+.contact-item:hover{
+
+    border-color: var(--gold);
+    background: #ffffff0a;
+    
+}
 .contact-item p{
 
     margin-top: 5px;
     font-size: 15px;
     overflow-wrap: anywhere;
+    color: white;
 
 }
 
@@ -566,4 +557,377 @@ footer small{
     right: 25px;
     width: 48px;
     height: 48px;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    background:var(--gold);
+    color:var(--navy);
+    font-size: 25px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 99;
+
+}
+
+#backToTop.show{
+
+    opacity: 1;
+    visibility: visible;
+
+}
+
+@media (max-width: 600px){
+
+    .practice-item{
+
+        gap: 15px;
+        padding: 22px 5px;
+
+    }
+
+    .practice-item h3{
+
+        font-size: 12PX;
+
+    }
+
+    .practice-item p{
+
+        font-family: 12px;
+        
+    }
+}
+
+@media (min-width:601px) and (max-width: 1024px){
+
+    .hero-inner{
+
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 30px;
+        padding: 45px 5%;
+        min-height: 550px;
+
+    }
+
+    .hero-photo{
+
+        aspect-ratio: 4 / 5;
+
+    }
+
+    .hero-content h1{
+
+        font-size: 48px;
+
+    }
+
+    .hero-content h2{
+
+        font-size: 16px;
+
+    }
+
+    .hero-quote{
+
+        font-size: 21px;
+
+    }
+
+    .hero-description{
+
+        font-size: 13px;
+
+    }
+
+    .section-padding{
+
+        padding: 70px 6%;
+
+    }
+
+    .about-content{
+
+        grid-template-columns: 140px 1fr;
+
+    }
+
+    .about-icon{
+
+        width: 130px;
+        height: 130px;
+        font-size: 60px;
+
+    }
+
+    .service-inner h2{
+        
+        font-size: 32px;
+
+    }
+}
+
+/* phone responsive layoutt*/
+
+@media (max-width: 600px){
+
+    .hero{
+
+        min-height: auto;
+
+    }
+
+    .hero-inner{
+
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 40px 7% 60px;
+
+    }
+
+    .hero-photo{
+
+        width: 75%;
+        max-width: 290px;
+        margin: auto;
+        aspect-ratio: 4 / 5;
+        border-radius: 150px 150px 20px 20px;
+        box-shadow: 7px 7px 0 var(--navy);
+
+    }
+
+    .photo-caption{
+
+        font-size: 9px;
+        padding: 12px;
+
+    }
+
+    .hero-content{
+
+        padding: 0 5px;
+
+    }
+
+    .law-symbol{
+        
+        font-size: 42px;
+        margin-bottom:10px ;
+
+    }
+
+    .eyebrow{
+
+        font-size: 9px;
+        letter-spacing: 2px;
+
+    }
+
+    .hero-content h1{
+
+        font-size: 43px;
+
+    }
+
+    .hero-content h2{
+
+        font-size: 14px;
+        line-height: 1.8;
+
+    }
+
+    .hero-quote{
+
+        font-size: 20px;
+
+    }
+
+    .hero-description{
+
+        font-size: 13px;
+        line-height: 1.8;
+
+    }
+
+    .primary-btn,
+    .contact-button{
+        
+        padding: 13px 23px;
+        font-size: 13px;
+
+    }
+
+    .section-heading{
+
+        margin-bottom: 35px ;
+
+    }
+
+    .section-padding{
+
+    padding: 65px 7%;
+
+    }
+
+    .section-heading h2{
+
+        font-size: 34px;
+
+    }
+
+    .about-content{
+
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 25px;
+
+    }
+
+    .about-icon{
+
+        width: 110px;
+        height: 110px;
+        font-size: 50px;
+        margin: auto;
+
+    }
+
+    .about-text p{
+
+        font-size: 13px;
+        line-height: 1.8;
+        text-align: left;
+
+    }
+
+    .about-text h3{
+
+        font-size: 23px;
+
+    }
+
+    .practice-item{
+
+        gap: 15px;
+        padding: 20px 5px;
+
+    }
+
+    .practice-number{
+
+        font-size: 23px;
+        min-width: 30px;
+
+    }
+
+    .practice-item h3{
+
+        font-size: 17px;
+        margin-bottom: 5px;
+
+    }
+
+    .practice-item p{
+
+        font-size: 12px;
+        line-height: 1.6;
+
+    }
+
+    .service-inner{
+
+        grid-template-columns: 1fr;
+        gap: 20px;
+
+    }
+
+    .service-inner h2{
+
+        font-size: 32px;
+
+    }
+
+    .service-inner > p {
+
+        font-size: 13px;
+        line-height: 1.8;
+
+    }
+
+    .contact{
+
+        padding: 65px 7%;
+
+    }
+
+    .contact-intro{
+
+        font-size: 13px;
+
+    }
+
+    .contact-icon{
+
+        min-width: 36px;
+        height: 36px;
+        font-size: 17px;
+
+    }
+
+    .contact-item{
+
+        gap: 14px;
+        padding: 15px;
+
+    }
+
+    .contact-item p{
+
+        font-size: 12px;
+
+    }
+
+    footer{
+
+        padding: 30px 15px;
+
+    }
+
+    .footer-brand{
+
+        font-size: 20px;
+
+    }
+
+    footer p{
+
+        font-size: 11px;
+        line-height: 1.7;
+
+    }
+
+    #backToTop{
+
+        width: 42px;
+        height: 42px;
+        right: 15px;
+        bottom: 15px;
+
+    }
+
+}
+
+.reveal{
+
+    opacity: 0;
+    transform: translateY(25px);
+    transition: 0.7s ease;
+
+}
+
+.reveal.visible{
+
+    opacity: 1;
+    transform: translateY(0);
+
 }
