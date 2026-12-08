@@ -51,3 +51,6 @@ sections.forEach(section => {
     section.classList.add("reveal");
     observer.observe(section);
 })
+
+document.getElementById("year").textContent =
+new Date().getFullYear();

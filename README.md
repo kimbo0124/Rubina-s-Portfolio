@@ -1,5 +1,5 @@
-# Rubina-s-Portfolio
-A professional porfolio website for my advocate sister, showcasing her journey, experience and works as an Social corporator.
+# Roobina's-Portfolio
+A professional portfolio website for my elder sister, showcasing her journey, experience and works as an Advocate and corporator.
 
 ## About the Project
 This website provides information about her Professional background, areas of practice, achievements and social work. It is designed to create a simple and accessible online presence.
@@ -9,7 +9,7 @@ This website provides information about her Professional background, areas of pr
 - Areas of practice
 - About section
 - Experience and achievements
-- Social works and contributions
+- Social work and contributions
 
 ## Languages used
 - HTML
