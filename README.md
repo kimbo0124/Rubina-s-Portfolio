@@ -1,22 +1,22 @@
-# Roobina's-Portfolio
+# ROOBINA'S PORTFOLIO
 A professional portfolio website for my elder sister, showcasing her journey, experience and works as an Advocate and corporator.
 
-## About the Project
+## ABOUT
 This website provides information about her Professional background, areas of practice, achievements and social work. It is designed to create a simple and accessible online presence.
 
 ## LINK TO THE WEBSITE
 [Roobina's Portfolio](https://rubina-portfolio-sage.vercel.app/)
 
-## Features
+## FEATURES 
 - Areas of practice
 - About section
 - Experience and achievements
 - Social work and contributions
 
-## Languages used
+## LANGUAGES USED
 - HTML
 - CSS
 - JavaScript
 
-## AI Usage
+## AI USAGE !!
 I took some help from AI while working on this project, mostly for fixing bugs/errors and to correct the grammer in the texts. The coding and changes were done by me.
